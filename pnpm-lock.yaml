@@ -200,8 +200,8 @@ importers:
         specifier: 7.0.2007
         version: 7.0.2007
       textlint-tester:
-        specifier: 16.1.1
-        version: 16.1.1
+        specifier: 16.1.2
+        version: 16.1.2
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -621,38 +621,44 @@ packages:
   '@textlint/ast-node-types@16.1.1':
     resolution: {integrity: sha512-61wYGuMgBRPZM+3w7Bx0ipnxv9/ltw+7p7esc1kTZxlo84pE96D5ktgj/HbVPwXxk1IGaa3mVds58IkBaP1pvw==}
 
-  '@textlint/ast-tester@16.1.1':
-    resolution: {integrity: sha512-e52+hLlhYHUL6Dcza+CgCjU/w2kRc2rhTAEguJKMtcgZuIct2e4l85XBewkVuPsP1B7C4LW3US3/2avvwK7VUQ==}
+  '@textlint/ast-node-types@16.1.2':
+    resolution: {integrity: sha512-++pb7qwrQAZrvqyhDEmRCgRHTGiYYR3HOcKmiNMhFOkDFZ+YUYcRxRWKLTcktv4Rw8xQn3NBHnIGw9hIVH9RCw==}
 
-  '@textlint/ast-traverse@16.1.1':
-    resolution: {integrity: sha512-cLQAFW53dYcEfMD8luMe9u4lIAa2EnMKfHQn/lU4ReNfvOOVLpQsk9M52WuI6+5o1HhB6gVh+dV5sEjw5U9/1A==}
+  '@textlint/ast-tester@16.1.2':
+    resolution: {integrity: sha512-OC38LzhkudNs4HutG04QULq8gcMaYoq/FmGETcUchCvaLX5KtYEuF01AIYvlm9w0qCvedwHALhkKjB2UdpL7kQ==}
 
-  '@textlint/feature-flag@16.1.1':
-    resolution: {integrity: sha512-yr8hAb1DfTe6rHx3ppajYGxsRYeWMrJxgZtJAOZDlc8lnJrTGzmU8pKTBHHWBtG+HAVlgzVUrDIthi2f40sQ1w==}
+  '@textlint/ast-traverse@16.1.2':
+    resolution: {integrity: sha512-zcAlll05FqZSkrnIi70JneLFDFSjUwCe3AR5zSdCp9Pv4If8g8ZF1PG2WsZQr+U1/Gre5jmsBHXJzpVOQzXvhQ==}
 
-  '@textlint/kernel@16.1.1':
-    resolution: {integrity: sha512-WwLbRa7u3uz9NKx6hZoRd9BzjSbW6oD1Dy0cvDAMEHSd+eaIPKuAn3rFTacZPA4oTqJenkos4J9F7CQoPTY08w==}
+  '@textlint/feature-flag@16.1.2':
+    resolution: {integrity: sha512-R5EIyST7iJwCabHyHHjI65VfDggSsfUl6CVndeaGRm1qrBoPdeODDq7tWDEWTsCo8ZrkIGuBaapkWBZKidM7iw==}
 
-  '@textlint/markdown-to-ast@16.1.1':
-    resolution: {integrity: sha512-Nfrk2txfvmp3MGiC1GndjPxVoLIUSpMvKRyD0+zAPnczW0FaOxB39xGb8onRAm9lu+35XWzQatA39XczQs3YDg==}
+  '@textlint/kernel@16.1.2':
+    resolution: {integrity: sha512-cC0j2V8H6DVrz1Mj2MdyeK9WRBtqoh/fSj+on2lMwdlTAjdOVa0KONRFTvfUDjJTp8aDPk9C1qMiS+mxNo+/8g==}
 
-  '@textlint/source-code-fixer@16.1.1':
-    resolution: {integrity: sha512-Zh1oxbr9I9zeXz15wKnADmHWnt7vo91Q0wB+pTHSTMFXgx8xhWuXzZORgZRkfh4dIVTz3jeCvDnQb19wkitliQ==}
+  '@textlint/markdown-to-ast@16.1.2':
+    resolution: {integrity: sha512-zasofZ6AmUV/sQ+j5+fakFWllxExZ9RJXK6hg/So9SkD2bTUWW7YCNsE2cBRUeWY3yN0DLsNqLe31jNWF9c3VQ==}
 
-  '@textlint/text-to-ast@16.1.1':
-    resolution: {integrity: sha512-jHy+UuFq2hjHbt6XeXxwDmLpeMVoHspcRgA8sY48249WHlee7YEoN7yGiqsCQ2QbnbvtsNQ1Vif8N2Np4P5RNw==}
+  '@textlint/source-code-fixer@16.1.2':
+    resolution: {integrity: sha512-TP2pOwIovamAsV/Q9VsFX46FvsQ/PvahpzkFvwSmZVvGyA6qv0HyqimIp3QD7m8E1201edovujVKlNBmK47Ybw==}
 
-  '@textlint/textlint-plugin-markdown@16.1.1':
-    resolution: {integrity: sha512-LrHEQ2okVUMYJsKNqNmvFtmm4UQ0UXIIBVdG+rJcUgsM3P26pevoeuWfCbt+laxVEbH30o/zH9E+So7kvCQAkA==}
+  '@textlint/text-to-ast@16.1.2':
+    resolution: {integrity: sha512-yfHo+edHAKUb0e1U2rUyvYXs/cVWlyZkjjph7YwkD+QteZpLJt8NQJBScsb6Zgu0VdCK8cDNcGC720yV3BhTtQ==}
 
-  '@textlint/textlint-plugin-text@16.1.1':
-    resolution: {integrity: sha512-gj8ncZ3aJrCfGdszkGCfVbi8hPDSPdTIQoJjgzjyMlUr6GolCEFBUDWRvWpCmsduE0gvAy/jBaDp1OUCnh9NIg==}
+  '@textlint/textlint-plugin-markdown@16.1.2':
+    resolution: {integrity: sha512-hvaBJJiVJ5ScXqprvjadTpt+RXA6qUqLvuXdja5DcsBDhNB/jn2EjMj7Tt+PC4CyvpQemBJoiugvLyu5CUPyZw==}
+
+  '@textlint/textlint-plugin-text@16.1.2':
+    resolution: {integrity: sha512-aPxzsDV4NT8LFCKHEb4cqH7l/I7ouaZOIG/EjgFZcw4sc7GQkE5SY+S0JBqq1QFCosm2qTM5ND1QkaUD+jxNLw==}
 
   '@textlint/types@16.1.1':
     resolution: {integrity: sha512-K8VmOG8ZnNtTlH4iS4TygnU6cMQr9zciHB55sg/c892xPgnELdld2UngibS5V3vT+SDHf5glxuhWcbYeQFYW7A==}
 
-  '@textlint/utils@16.1.1':
-    resolution: {integrity: sha512-hiQVXlRGrGbKF9gfa3+agIR1En7zxe7AyZaRKM9/gD32y7Yo57sJb1bxiORx3ogkatlBlc5zVuWfL+i7qg7dwA==}
+  '@textlint/types@16.1.2':
+    resolution: {integrity: sha512-/Qzj17FJSrL3Wtki6yruKLWmBKHo+uHNVAgII+/T0+XwbKh6mDtivxivSCp+cuyIrmuMBKYc/FTFvP1rRpJEIw==}
+
+  '@textlint/utils@16.1.2':
+    resolution: {integrity: sha512-R0I+oe3PonncR1CZ9HFhWv33bY+kUrOLDKRfcyVgaVMtG30eba1zYrWhuSMCoiYr6M4L1+NxTv+w0PgEDXRugQ==}
 
   '@tybys/wasm-util@0.10.5':
     resolution: {integrity: sha512-dOGOPxlaNV+G046mZzN+9C0dAcQZeSKcXiVaM0TYy/LM4ttTmgSBDxYfovcYI8Em3+eAbiAYpvWLOv8+ZVRJKA==}
@@ -1142,8 +1148,8 @@ packages:
     resolution: {integrity: sha512-UOtaksJ3SK3KLHba2i9I27fvuZNfBlImDP5wKsCOxCDMRDNxlipCe8rmnUAaDpqlQ93upnA0SzF2pjWhttozSA==}
     engines: {node: '>=16.20.0'}
 
-  textlint-tester@16.1.1:
-    resolution: {integrity: sha512-8nU6bVkyC2xsOcSfFFJcGCB05poiiuMqbP00LEG18nB6LdZAgNd4deVDub38uzrv4juS7E19g6TkyLiYqYLMUg==}
+  textlint-tester@16.1.2:
+    resolution: {integrity: sha512-bZ2iYhmd31O8lqxYQjePNEBosVdqWqpPgbqJsihNR/5uWvboMH5CUSvnbCUQI1bRqT+2bonPxGeFALr1MzQxow==}
 
   tinybench@6.2.3:
     resolution: {integrity: sha512-Al01C2JIBnO2CXCAPbpAl6sUiOZHeThGtHYNTa51JRw9PyWOCdr+9Ong05R4qg/Sk3+H645E8ov1h2c58ityNw==}
@@ -1490,63 +1496,69 @@ snapshots:
 
   '@textlint/ast-node-types@16.1.1': {}
 
-  '@textlint/ast-tester@16.1.1':
+  '@textlint/ast-node-types@16.1.2': {}
+
+  '@textlint/ast-tester@16.1.2':
     dependencies:
-      '@textlint/ast-node-types': 16.1.1
+      '@textlint/ast-node-types': 16.1.2
       debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
 
-  '@textlint/ast-traverse@16.1.1':
+  '@textlint/ast-traverse@16.1.2':
     dependencies:
-      '@textlint/ast-node-types': 16.1.1
+      '@textlint/ast-node-types': 16.1.2
 
-  '@textlint/feature-flag@16.1.1': {}
+  '@textlint/feature-flag@16.1.2': {}
 
-  '@textlint/kernel@16.1.1':
+  '@textlint/kernel@16.1.2':
     dependencies:
-      '@textlint/ast-node-types': 16.1.1
-      '@textlint/ast-tester': 16.1.1
-      '@textlint/ast-traverse': 16.1.1
-      '@textlint/feature-flag': 16.1.1
-      '@textlint/source-code-fixer': 16.1.1
-      '@textlint/types': 16.1.1
-      '@textlint/utils': 16.1.1
+      '@textlint/ast-node-types': 16.1.2
+      '@textlint/ast-tester': 16.1.2
+      '@textlint/ast-traverse': 16.1.2
+      '@textlint/feature-flag': 16.1.2
+      '@textlint/source-code-fixer': 16.1.2
+      '@textlint/types': 16.1.2
+      '@textlint/utils': 16.1.2
       debug: 4.4.3
       fast-equals: 4.0.3
     transitivePeerDependencies:
       - supports-color
 
-  '@textlint/markdown-to-ast@16.1.1':
+  '@textlint/markdown-to-ast@16.1.2':
     dependencies:
-      '@textlint/ast-node-types': 16.1.1
+      '@textlint/ast-node-types': 16.1.2
 
-  '@textlint/source-code-fixer@16.1.1':
+  '@textlint/source-code-fixer@16.1.2':
     dependencies:
-      '@textlint/types': 16.1.1
+      '@textlint/types': 16.1.2
       debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
 
-  '@textlint/text-to-ast@16.1.1':
+  '@textlint/text-to-ast@16.1.2':
     dependencies:
-      '@textlint/ast-node-types': 16.1.1
+      '@textlint/ast-node-types': 16.1.2
 
-  '@textlint/textlint-plugin-markdown@16.1.1':
+  '@textlint/textlint-plugin-markdown@16.1.2':
     dependencies:
-      '@textlint/markdown-to-ast': 16.1.1
-      '@textlint/types': 16.1.1
+      '@textlint/markdown-to-ast': 16.1.2
+      '@textlint/types': 16.1.2
 
-  '@textlint/textlint-plugin-text@16.1.1':
+  '@textlint/textlint-plugin-text@16.1.2':
     dependencies:
-      '@textlint/text-to-ast': 16.1.1
-      '@textlint/types': 16.1.1
+      '@textlint/text-to-ast': 16.1.2
+      '@textlint/types': 16.1.2
 
   '@textlint/types@16.1.1':
     dependencies:
       '@textlint/ast-node-types': 16.1.1
 
-  '@textlint/utils@16.1.1': {}
+  '@textlint/types@16.1.2':
+    dependencies:
+      '@textlint/ast-node-types': 16.1.2
+
+  '@textlint/utils@16.1.2': {}
 
   '@tybys/wasm-util@0.10.5':
     dependencies:
@@ -1829,13 +1841,13 @@ snapshots:
 
   string-argv@0.4.0: {}
 
-  textlint-tester@16.1.1:
+  textlint-tester@16.1.2:
     dependencies:
-      '@textlint/feature-flag': 16.1.1
-      '@textlint/kernel': 16.1.1
-      '@textlint/textlint-plugin-markdown': 16.1.1
-      '@textlint/textlint-plugin-text': 16.1.1
-      '@textlint/types': 16.1.1
+      '@textlint/feature-flag': 16.1.2
+      '@textlint/kernel': 16.1.2
+      '@textlint/textlint-plugin-markdown': 16.1.2
+      '@textlint/textlint-plugin-text': 16.1.2
+      '@textlint/types': 16.1.2
     transitivePeerDependencies:
       - supports-color
 
